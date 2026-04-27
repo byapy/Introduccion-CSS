@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fondos CSS</title>
+    </head>
+    <body class="fondo-personalizado">
+        <header>
+            <nav>
+                <ul class="ul-barra">
+                    <li class="li-barra"> <a href="index.html">Inicio</a> </li>
+                    <li class="li-barra"> <a
+                            href="esctructura_css.html">Esctuctura CSS</a> </li>
+                    <li class="li-barra"> <a href="colores.html">Colores</a>
+                    </li>
+                    <li class="li-barra"> <a href="bordes.html">Bordes</a> </li>
+                    <li class="li-barra"> <a href="sombras.html">Sombreadas</a>
+                    </li>
+                    <li class="li-barra"> <a href="fondos.html">Fondos</a> </li>
+                </ul>
+            </nav>
+            <h1>Fondos</h1>
+        </header>
+        <main>
+            <ol class="bg-items">
+                <li>background-color</li>
+                <p>La propiedad background-color en CSS se utiliza para definir
+                    el color de fondo de un elemento HTML. Permite establecer un
+                    color sólido detrás del contenido (como texto, imágenes u
+                    otros elementos) dentro de un contenedor. Este color puede
+                    indicarse mediante diferentes formatos, como nombres de
+                    colores (red, blue, green), valores hexadecimales (#ff0000),
+                    valores RGB (rgb(255,0,0)), RGBA (rgba(255,0,0,0.5) para
+                    incluir transparencia) o HSL. Cuando se aplica
+                    background-color, el color cubre todo el área del elemento,
+                    incluyendo el espacio de relleno o padding, pero no el
+                    margen externo.</p>
+                <div class="bg-imgs">
+                    <img src="https://www.stechies.com/userfiles/images/backgroundcolorhtml1200x700webp1577801469.webp" alt>
+                    <img src="https://s3-ap-southeast-1.amazonaws.com/djamblog/article-040320062307.png" alt>
+                </div>
+                <li>background-image</li>
+                <p>La propiedad background-image se utiliza para colocar una
+                    imagen como fondo de un elemento HTML. En lugar de un color
+                    simple, esta propiedad permite usar archivos gráficos (por
+                    ejemplo, .jpg, .png, .gif, .svg) para decorar el fondo de
+                    una sección, un cuadro o toda una página web. La imagen se
+                    especifica normalmente usando la función url() que contiene
+                    la ruta o dirección del archivo, por ejemplo:
+                    background-image: url("imagen.jpg");. Por defecto, si la
+                    imagen es más pequeña que el elemento, se repetirá varias
+                    veces para llenar todo el espacio disponible.</p>
+                <div class="bg-imgs">
+                    <img src="https://www.programiz.com/sites/tutorial2program/files/css-background-image-top-example.png" alt>
+                    <img src="https://i.ytimg.com/vi/eMm5ZRegedI/maxresdefault.jpg" alt>
+                </div>
+                <li>background-repeat</li>
+                <p>La propiedad background-repeat controla si una imagen de
+                    fondo se repite o no dentro de un elemento. Cuando se
+                    utiliza background-image, el comportamiento predeterminado
+                    del navegador es repetir la imagen tanto horizontal como
+                    verticalmente para llenar todo el espacio del elemento. Sin
+                    embargo, con background-repeat se puede modificar este
+                    comportamiento.</p>
+                <div class="bg-imgs">
+                    <img src="https://segakuin.com/css/img/background-repeat.webp" alt>
+                    <img src="https://th.bing.com/th/id/R.2c3f56c52974e016f7bea92f68f31525?rik=g9iYj%2bWphNanxQ&riu=http%3a%2f%2fmrinitialman.com%2fTestSite%2fHTMLBook%2fPictures%2fCSS-Backgrounds%2fbackground-repeat.jpg&ehk=LAyx5IbNSvcba6I8aHasJsEUljXTsyk1dgDSzhU4%2b2c%3d&risl=&pid=ImgRaw&r=0"alt>
+                </div>
+                <li>opacity</li>
+                <p>La propiedad opacity se utiliza para controlar el nivel de
+                    transparencia de un elemento en CSS. Esta propiedad acepta
+                    valores entre 0 y 1, donde 0 significa que el elemento es
+                    completamente transparente (invisible) y 1 significa que es
+                    totalmente visible sin ninguna transparencia.</p>
+                <div class="bg-imgs">
+                    <img src="https://th.bing.com/th/id/R.eed3a2945ab7516e56d3168ec5680351?rik=6tPZOZ47V13VrQ&pid=ImgRaw&r=0" alt>
+                    <img src="https://www.tutorialbrain.com/wp-content/uploads/2019/05/CSS-Opacity.png" alt>
+                </div>
+                <li>background-attachment</li>
+                <p>La propiedad background-attachment en CSS se utiliza para
+                    definir cómo se comporta una imagen de fondo cuando el
+                    usuario se desplaza (hace scroll) por la página. Esta
+                    propiedad controla si la imagen de fondo se mueve junto con
+                    el contenido o si permanece fija en la pantalla. Tiene
+                    varios valores principales: scroll, que es el valor
+                    predeterminado y hace que la imagen se desplace junto con el
+                    contenido de la página; fixed, que mantiene la imagen fija
+                    en la pantalla mientras el contenido se mueve, creando un
+                    efecto visual interesante conocido como efecto parallax; y
+                    local, que hace que el fondo se desplace junto con el
+                    contenido del propio elemento al que está aplicado.</p>
+                <div class="bg-imgs">
+                    <img src="https://www.formget.com/wp-content/uploads/2014/09/background-attachment.png" alt>
+                    <img src="https://th.bing.com/th/id/R.3715b14d4287dfd52690b653bba0d1c8?rik=kslnFLjWbWgzKQ&pid=ImgRaw&r=0" alt>
+                </div>
+            </ol>
+
+            <section class="conclucion">
+                <h2>Conclusión</h2>
+                <p>Todas las propiedades  de fondo de CSS permiten controlar 
+                    completamente la apariencia visual que tendra el fondo 
+                    de un elemento en una pagina web. Atravez de estas propiedades
+                     es posible definir desde un simple color hasta imagenes complejas
+                      que se ajustan, se repiten o se mantienen fijas dentro del diseño
+                </p>
+                <p>Ademas, CSS permite combinar todas estas configuraciones en la propiedad
+                     abreviada background, lo que facilita escribir codigo mas limpio y organizado</p>
+            </section>
+        </main>
+        <footer>
+            <p>Creado por: Bryan Alfredo Yaquián Pineda</p> <p>Carnet: 2024-004773</p><p>Desarollador FullStack 500</p>  <p>12/03/2026</p>
+        </footer>
+    </body>
+</html>

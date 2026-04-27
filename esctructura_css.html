@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Esctuctura de CSS</title>
+</head>
+    <header>
+        <nav>
+            <ul class="ul-barra">
+                <li class="li-barra"> <a href="index.html">Inicio</a> </li>
+                <li class="li-barra"> <a href="esctructura_css.html">Esctuctura CSS</a>    </li>
+                <li class="li-barra"> <a href="colores.html">Colores</a>   </li>
+                <li class="li-barra"> <a href="bordes.html">Bordes</a>  </li>
+                <li class="li-barra"> <a href="sombras.html">Sombreadas</a>   </li>
+                <li class="li-barra"> <a href="fondos.html">Fondos</a>   </li>
+            </ul>
+        </nav>
+        <h1>Esctuctura de CSS</h1>
+    </header>
+<body>
+    <main>
+        <section class="css-estructura">
+            <p>Los documentos CSS son archivos de texto (igual que los documentos HTML), sólo que en este caso tienen extensión .css en lugar de .html. En el código de un documento .css se escriben una serie de órdenes y el cliente (navegador) las interpreta y aplica a los documentos HTML.
+                En este artículo vamos a ver como es la sintaxis de un archivo .css y como se debe escribir el código CSS.
+            </p>
+            <ul class="li-definiciones">
+                    <div class="propiedades-css">
+                        <img src="https://1.bp.blogspot.com/-Nuz8jHTObRo/XA3kh7u4xGI/AAAAAAAACUk/i-BsiX2fiSsYzQAoYh1wKgZ85-grDhYsQCLcBGAs/s1600/css3.PNG"  class="regla-img" alt="">
+                    </div>
+                <li>Selector</li>
+                    <p>En CSS, un selector es el elemento de la sintaxis que se utiliza para identificar y seleccionar uno o varios elementos dentro de un documento de HTML a los cuales se les aplicarán estilos. Los selectores permiten indicar al navegador exactamente qué partes de la página deben recibir determinadas reglas de diseño, como colores, tamaños, márgenes o posiciones. Existen diferentes tipos de selectores, entre ellos los selectores de etiqueta, de clase, de identificador (id), universales y combinados, que permiten aplicar estilos de manera más específica o general según las necesidades del diseño.</p>
+                    <div class="propiedades-css">
+                        <img src="https://lenguajecss.com/css/introduccion/estructura-de-css/sintaxis-visual.png"   class="regla-img" alt="">
+
+                    </div>
+                <li>Propiedad</li>
+                    <p>En CSS, una propiedad es una característica o atributo que define qué aspecto visual de un elemento HTML se desea modificar o controlar. Las propiedades indican al navegador qué tipo de estilo debe aplicarse a los elementos seleccionados, como por ejemplo el color del texto, el tamaño de la fuente, el espacio entre elementos, el fondo, el borde o la alineación. Cada propiedad representa una característica específica del diseño y se escribe dentro de una regla CSS después del selector, seguida de dos puntos.</p>
+                    <div class="propiedades-css">
+                        <img src="https://wiki.cifprodolfoucha.es/images/4/46/Propiedades-e-valores-CSS.PNG"    class="regla-img" alt="">
+                    </div>
+                <li>Valor</li>
+                    <p>En CSS, un valor es el dato o configuración que se asigna a una propiedad para definir exactamente cómo se aplicará el estilo a un elemento de HTML. Es decir, el valor determina el resultado específico que tendrá la propiedad dentro de la página. Por ejemplo, si la propiedad es color, el valor podría ser red, blue o un código hexadecimal; si la propiedad es font-size, el valor podría ser 16px, 1em o large. Los valores pueden representarse mediante números, palabras clave, medidas, porcentajes o códigos de color, dependiendo de la propiedad que se esté utilizando.</p>
+                    <div class="propiedades-css">
+                        <img src="https://disenowebakus.net/imagenes/articulos/estructura-instruccion-css.jpg" class="regla-img" alt="">
+                    </div>
+            </ul> 
+            <article class="ejemplos">
+                <h3>Algunos Ejemplos:</h3>
+                <div class="ejemplos-pics">
+                    <img src="https://blog.sap-press.com/hs-fs/hubfs/2242_08_002.png?width=853&height=279&name=2242_08_002.png" alt="">
+                </div>
+            </article>
+        </section>
+
+
+        <hr>
+        <section class="modelo-caja">
+            <h2>¿Que es el Modelo de Cajas en CSS?</h2>
+                <p>El modelo de cajas (Box Model) en HTML y CSS es un principio fundamental del diseño web que describe la forma en que el navegador representa y calcula el espacio que ocupa cada elemento dentro de una página. Según este modelo, todos los elementos HTML se muestran como una caja rectangular compuesta por varias áreas que trabajan juntas para determinar su tamaño y su separación con otros elementos. Estas áreas incluyen el contenido, que es donde se muestra el texto, imágenes u otros componentes; el padding o relleno, que es el espacio interno entre el contenido y el borde; el border o borde, que rodea y delimita visualmente el elemento; y el margin o margen, que es el espacio exterior que separa la caja de otros elementos de la página.</p>
+                <div class="modelo-img">
+                    <img src="https://i.ytimg.com/vi/4CMOII_oiU0/maxresdefault.jpg" class="box-img" alt="">
+                </div>
+
+        </section>
+
+
+        <hr>
+        <section class="diferencia-elementos">
+            <h2>Elementos de línea y elementos de bloque</h2>
+                <p>En HTML, existen los elementos Inline (en línea) y los elementos Block (de bloque), estos son fundamentales para comprender cómo se estructura y se presenta el contenido en una página web. Estos dos tipos de elementos se comportan de manera diferente y afectan la disposición y el flujo de los elementos en el documento HTML. A continuación, exploraremos qué son, cómo funcionan, sus diferencias y cómo puedes utilizarlos para crear diseños efectivos y bien organizados.</p>
+            <h3>Elementos en linea</h3>
+                <p>Los elementos de tipo Inline solo ocupan el espacio necesario para mostrar su contenido, es decir, no se extienden automáticamente al ancho completo del contenedor. Estos elementos no comienzan en una nueva línea; en cambio, se alinean junto a otros elementos inline que los rodean, como palabras en una oración. Los elementos Inline generalmente contienen solo otros elementos Inline o contenido de texto.</p>
+                    <div class="modelo-img">
+                        <img src="https://desarrolladoresweb.org/wp-content/uploads/elementos-inline-HTML.jpg" alt="" class="box-img">
+                    </div>
+            <h3>Elementos en bloque</h3>
+                <p>Los elementos, en HTML (lenguaje de marcas de hipertexto - Hypertext Markup Language) usualmente son elementos "en bloque" o elementos "en línea". Un elemento en bloque ocupa todo el espacio de su elemento padre (contenedor), creando así un "bloque". Este artículo ayuda a explicar lo que esto significa.
+                    Un elemento en bloque es aquel que comienza en una nueva línea, y acaba al final de ésta. Independientemente de las circunstancias, aunque aún quede espacio en la línea anterior para escribir su contenido, si creamos un elemento en bloque, comenzará en la línea siguiente.
+.
+                    <div class="modelo-img">
+                        <img src="https://desarrolladoresweb.org/wp-content/uploads/elementos-en-bloque-HTML-block.jpg" alt="">
+                    </div>
+ 
+
+                </p>
+        </section>
+
+    </main>
+    <footer>
+        <p>Creado por: Bryan Alfredo Yaquián Pineda</p> <p>Carnet: 2024-004773</p><p>Desarollador FullStack 500</p>  <p>12/03/2026</p>
+
+    </footer>
+</body>
+</html>

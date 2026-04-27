@@ -1,0 +1,310 @@
+.ul-barra{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.li-barra{
+    float: left;
+}
+
+.li-barra a{
+    display: block;
+    color: white;
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 35px;
+}
+
+.li-barra a:hover{
+    background-color: #111;
+}
+
+h1, h2, h3{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+.css-intro{
+    width: 250px;
+    
+}
+
+.imagenes-intro{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.forma-coment {
+    display: flex;
+    justify-content: center;
+}
+
+h5{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.aplicar-formas{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.aplicar-formas2{
+    display: flex;
+    justify-content: center;
+}
+.aplicar-formas2 img{
+    margin:  10px;
+    width: 500px;
+}
+
+.aplicar-formas3{
+    display: flex;
+    justify-content: center;
+}
+.aplicar-formas3 img{
+    width: 480px;
+    height: 280px;
+}
+footer{
+    display: flex;
+    background-color: #333;
+    justify-content: space-between;
+    color: white;
+    margin: 0;
+    padding: 4px;
+    height: 50px;
+    overflow: hidden;
+}
+
+.li-definiciones li{
+    list-style-type: upper-alpha;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.li-definiciones p{
+    padding-right: 100px;
+}
+
+.propiedades-css {
+    display: flex;
+    justify-content: center;
+}
+.ejemplos-pics {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.modelo-img{
+    display: flex;
+    justify-content: center;
+}
+
+
+.lista-colores{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+    overflow: hidden;
+    border: 2px black solid;
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+}
+.lista-colores2{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: tomato;
+    overflow: hidden;
+    border: 2px black solid;
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+}
+
+
+#red-p{
+    color: red;
+}
+#blue-p{
+    color: #0f0fce;
+}
+#violet-p{
+    color: rgb(238, 130, 238);
+}
+
+.lista-colores li{
+    margin: 35px;
+}
+.lista-colores2 li{
+    margin: 35px;
+}
+
+.color-img{
+    display: flex;
+    justify-content: center;
+}
+
+.colorespagina{
+    background-color: #f1f1ff;
+}
+.contenedor-ejemplo{
+    background-color: rgba(126, 252, 0, 0.274);
+    background: linear-gradient(1deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 47%, rgba(237, 221, 83, 1) 100%);
+    font-size: 20px;
+}
+
+.tabla-color{
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    border-collapse: collapse;
+    border: 1px black solid;
+}
+.tabla-color th{
+    background-color: rgba(255, 0, 0, 0.438);
+}
+.tabla-color td{
+    background-color: yellow;
+    border: 1px black solid;
+}
+
+
+
+.bordes-contenido{
+    border-collapse: collapse;
+    border: 3px black solid;
+}
+
+.tipos-bordes{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#solid{
+    border: 3px rgb(255, 0, 0) solid;
+   
+}
+#dotted{
+    border: 3px rgb(0, 119, 255) dotted;
+}
+#dashed{
+    border: 3px rgb(0, 255, 55) dashed;
+}
+#double{
+    border: 5px rgb(255, 0, 149) double;
+}
+#groove{
+    border: 5px rgb(0, 174, 255) groove;
+}
+#ridge{
+    border: 5px black ridge;
+}
+#inset{
+    border: 5px rgb(124, 74, 18) inset;
+}
+#outset{
+    border: 5px rgb(255, 102, 0) outset;
+}
+
+.imagenes-borde{
+    text-align: center;
+    border: 10px outset black;
+}
+#css-logo{
+    width:  210px;
+    border: salmon solid 10px;
+}   
+#html-logo{
+    width: 140px;
+    border: red solid 10px;
+    border-radius: 20px;
+}
+#js-logo{
+    width: 140px;
+    border: #0f0fce dotted 10px;
+}
+
+.caja-sombreada{
+    background-color: #0f0fce;
+    height: 150px;
+    margin: 50px;
+    box-shadow: 54px 10px 0px -17px rgba(0,0,0,1) inset;
+    color: white;
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+
+
+#shadow-text-title{
+    text-shadow: 8px 20px 3px rgba(192, 19, 19, 0.4);
+}
+
+
+
+
+/* Tamaño de Imagenes */
+.box-img{
+    width: 520px;
+}
+.shadow-img{
+    display: flex;
+    justify-content: center;
+}
+
+.shadow-img img{
+    width: 480px;
+    box-shadow: 54px 10px 0px 21px black;
+
+
+
+
+}
+.bg-imgs img{
+    width: 350px;
+    margin: 10px;
+}
+
+.regla-img{
+    width: 520px;
+}
+
+.bg-items{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.fondo-personalizado {
+    background-image: url(https://th.bing.com/th/id/R.4dd5ab94093f49b2f1febe41fffa2774?rik=tBspTGwVzAh%2bIg&riu=http%3a%2f%2fcdn.akamai.steamstatic.com%2fsteamcommunity%2fpublic%2fimages%2fitems%2f210170%2fb3ccf0c4675b864cea6901b46fcfa40a5a9a98fd.jpg&ehk=7w20AJZvm5TPQtCu1p%2feNh342Zmh1tSt%2fgOovsPyPWQ%3d&risl=&pid=ImgRaw&r=0);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+.bg-imgs{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    opacity: 0.5;
+}
